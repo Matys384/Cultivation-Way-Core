@@ -1,33 +1,33 @@
-key,cz,ch,en,ru
-item_mat_violet_gold,紫金,紫金,Violet Gold,Фиолетовое Золото
-item_mat_hunyuan,混元,混元
-item_class_halberd,戟,戟,Halberd,Алебарда
-item_class_halberd_rare,戟(稀有),戟(稀有),Rare Halberd,Редкая Алебарда
-item_class_halberd_epic,戟(史诗),戟(史诗),Epic Halberd,Эпическая Алебарда
-item_class_halberd_legendary,戟(传说),戟(传说),Legendary Halberd,Легендарная Алебарда
-item_class_dy,道玉,道玉
-item_class_dy_rare,道玉(稀有),道玉(稀有)
-item_class_dy_epic,道玉(史诗),道玉(史诗)
-item_class_dy_legendary,道玉(传说),道玉(传说)
-item_class_seal,印,印,Seal,Печать
-item_class_seal_rare,印(稀有),印(稀有),Rare Seal,Редкая Печать
-item_class_seal_epic,印(史诗),印(史诗),Epic Seal,Эпическая Печать
-item_class_seal_legendary,印(传说),印(传说),Legendary Seal,Легендарная Печать
-item_class_gourd,葫芦,葫芦,Gourd,Тыква
-item_class_gourd_rare,葫芦(稀有),葫芦(稀有),Rare Gourd,Редкая Тыква
-item_class_gourd_epic,葫芦(史诗),葫芦(史诗),Epic Gourd,Эпическая Тыква
-item_class_gourd_legendary,葫芦(传说),葫芦(传说),Legendary Gourd,Легендарная Тыква
-cw_item_class_weapon,武器($item_level$$item_stage$),武器($item_level$$item_stage$),Weapon($item_level$$item_stage$),Оружие($item_level$$item_stage$)
-cw_item_class_halberd,戟($item_level$$item_stage$),戟($item_level$$item_stage$),Halberd($item_level$$item_stage$),Алебарда($item_level$$item_stage$)
-cw_item_class_seal,印($item_level$$item_stage$),印($item_level$$item_stage$),Seal($item_level$$item_stage$),Печать($item_level$$item_stage$)
-cw_item_class_gourd,葫芦($item_level$$item_stage$),葫芦($item_level$$item_stage$),Gourd($item_level$$item_stage$),Тыква($item_level$$item_stage$)
-cw_item_class_dy,道玉($item_level$$item_stage$),道玉($item_level$$item_stage$)
-item_衡山印,衡山印,衡山印,Hengshan Seal,Печать Хэншань
-item_恒山印,恒山印,恒山印,Hengshan Seal,Печать Хэншань
-item_华山印,华山印,华山印,Huashan Seal,Печать Хуашань
-item_嵩山印,嵩山印,嵩山印,Songshan Seal,Печать Суншань
-item_泰山印,泰山印,泰山印,Taishan Seal,Печать Тайшань
-item_紫金葫芦,紫金葫芦,紫金葫芦,Zijin Gourd,Фиолетовая Золотая Тыква
-item_赤血戟,赤血戟,赤血戟,Chixue Halberd,Алебарда Красной Крови
-item_先天道玉,先天道玉,先天道玉
-item_desc_先天道玉,能纳万法，无尽传承,能纳万法，无尽传承
+key,cz,ch,en,fr,ru
+item_mat_violet_gold,紫金,紫金,Violet Gold,Or Violet,Фиолетовое Золото
+item_mat_hunyuan,混元,混元,Primordial Chaos,Chaos Primordial,Первозданный Хаос
+item_class_halberd,戟,戟,Halberd,Hallebarde,Алебарда
+item_class_halberd_rare,戟(稀有),戟(稀有),Rare Halberd,Hallebarde Rare,Редкая Алебарда
+item_class_halberd_epic,戟(史诗),戟(史诗),Epic Halberd,Hallebarde Épique,Эпическая Алебарда
+item_class_halberd_legendary,戟(传说),戟(传说),Legendary Halberd,Hallebarde Légendaire,Легендарная Алебарда
+item_class_dy,道玉,道玉,Dao Jade,Jade du Dao,Нефрит Дао
+item_class_dy_rare,道玉(稀有),道玉(稀有),Rare Dao Jade,Jade du Dao Rare,Редкий Нефрит Дао
+item_class_dy_epic,道玉(史诗),道玉(史诗),Epic Dao Jade,Jade du Dao Épique,Эпический Нефрит Дао
+item_class_dy_legendary,道玉(传说),道玉(传说),Legendary Dao Jade,Jade du Dao Légendaire,Легендарный Нефрит Дао
+item_class_seal,印,印,Seal,Sceau,Печать
+item_class_seal_rare,印(稀有),印(稀有),Rare Seal,Sceau Rare,Редкая Печать
+item_class_seal_epic,印(史诗),印(史诗),Epic Seal,Sceau Épique,Эпическая Печать
+item_class_seal_legendary,印(传说),印(传说),Legendary Seal,Sceau Légendaire,Легендарная Печать
+item_class_gourd,葫芦,葫芦,Gourd,Gourde,Тыква
+item_class_gourd_rare,葫芦(稀有),葫芦(稀有),Rare Gourd,Gourde Rare,Редкая Тыква
+item_class_gourd_epic,葫芦(史诗),葫芦(史诗),Epic Gourd,Gourde Épique,Эпическая Тыква
+item_class_gourd_legendary,葫芦(传说),葫芦(传说),Legendary Gourd,Gourde Légendaire,Легендарная Тыква
+cw_item_class_weapon,武器($item_level$$item_stage$),武器($item_level$$item_stage$),Weapon($item_level$$item_stage$),Arme($item_level$$item_stage$),Оружие($item_level$$item_stage$)
+cw_item_class_halberd,戟($item_level$$item_stage$),戟($item_level$$item_stage$),Halberd($item_level$$item_stage$),Hallebarde($item_level$$item_stage$),Алебарда($item_level$$item_stage$)
+cw_item_class_seal,印($item_level$$item_stage$),印($item_level$$item_stage$),Seal($item_level$$item_stage$),Sceau($item_level$$item_stage$),Печать($item_level$$item_stage$)
+cw_item_class_gourd,葫芦($item_level$$item_stage$),葫芦($item_level$$item_stage$),Gourd($item_level$$item_stage$),Gourde($item_level$$item_stage$),Тыква($item_level$$item_stage$)
+cw_item_class_dy,道玉($item_level$$item_stage$),道玉($item_level$$item_stage$),Dao Jade($item_level$$item_stage$),Jade du Dao($item_level$$item_stage$),Нефрит Дао($item_level$$item_stage$)
+item_衡山印,衡山印,衡山印,Hengshan Seal,Sceau de Hengshan,Печать Хэншань
+item_恒山印,恒山印,恒山印,Hengshan Seal,Sceau de Hengshan,Печать Хэншань
+item_华山印,华山印,华山印,Huashan Seal,Sceau de Huashan,Печать Хуашань
+item_嵩山印,嵩山印,嵩山印,Songshan Seal,Sceau de Songshan,Печать Суншань
+item_泰山印,泰山印,泰山印,Taishan Seal,Sceau de Taishan,Печать Тайшань
+item_紫金葫芦,紫金葫芦,紫金葫芦,Zijin Gourd,Gourde d'Or Violet,Фиолетовая Золотая Тыква
+item_赤血戟,赤血戟,赤血戟,Chixue Halberd,Hallebarde de Sang Écarlate,Алебарда Красной Крови
+item_先天道玉,先天道玉,先天道玉,Innate Dao Jade,Jade du Dao Inné,Врожденный Нефрит Дао
+item_desc_先天道玉,能纳万法，无尽传承,能纳万法，无尽传承,Contains all arts and endless heritage,Contient toutes les techniques et un héritage sans fin,"Может вмещать все методы, бесконечное наследие"

@@ -1,45 +1,45 @@
-key,cz,en,ru
-Award,旧神馈赠,The Old Gods Gift,Дар Древних Богов
-Award Description,来自旧神的馈赠\n少年，你渴望力量吗？,A gift from the Old Gods,"Дар от Древних Богов\nМальчик， ты жаждешь силы?"
-WindowModInfo,模组信息,Mod Info,Информация о моде
-Element,灵根,Element,Элемент
-Element Description,灵根是生物的固有属性,Element is the inherent attribute of the creature,Элемент — это врожденное свойство существа
-Cultisys,修炼体系,Cultivation System,Система культивации
-Cultisys Description,修炼体系是生物的修炼方式,Cultivation System is the way of cultivation of creatures,Система культивации — это способ совершенствования существ
-Cultibook,功法,Cultibook,Книга культивации
-Cultibook Description,功法辅助修炼,Cultibook assist cultivation,Книга культивации помогает в совершенствовании
-Energy,源气,Energy,Энергия
-Energy Description,源气是基本的修炼资源,Energy is the basic cultivation resource,Энергия — это основной ресурс для совершенствования
-Blood,血脉,Blood,Кровь
-Blood Description,血脉传承一切,Blood inheritance everything,Кровь передает все наследие
-Item,法宝,Magic Equipment,Магическое снаряжение
-Item Description,法宝护卫修炼之路,Magic equipment guards the way of cultivation,Магическое снаряжение охраняет путь совершенствования
-Spell,法术,Spell,Заклинание
-Spell Description,法术护卫修炼之路,Spell guards the way of cultivation,Заклинания защищают путь совершенствования
-Elixir,丹药,Elixir,Эликсир
-Elixir Description,丹药是修炼的辅助资源,Elixir is the auxiliary resource of cultivation,Эликсир — это вспомогательный ресурс для совершенствования
-Status,状态效果,Status Effect,Эффект состояния
-Other,其他,Other,Прочее
-WindowItemLibrary,异宝阁,Item Library,Библиотека предметов
-WindowItemLibrary Description,天道的宝库,The treasure house of the god,Сокровищница Небес
-WindowCultibookLibrary,百法录,The Cultibook Library,Библиотека культивационных книг
-WindowCultibookLibrary Description,天道的珍藏功法,The Cultibook Library of the god,Сокровищница культивационных книг Небес
-WindowActorLibrary,群仙阁,The Actor Library,Библиотека персонажей
-WindowActorLibrary Description,群仙画卷还是旧神的收纳袋？,The Actor Library of the god,Библиотека персонажей Небес или сумка древних богов?
-WindowBloodLibrary,血脉图谱,Blood Library,Библиотека крови
-WindowBloodLibrary Description,血脉标本库？杂交试验场？,Blood Specimen Library? Hybridization Experiment Field?,Библиотека образцов крови? Экспериментальный центр гибридизации?
-CreateBloodGroup,创建血脉分组,Create Blood Group,Создать группу крови
-MergeBlood,融合血脉,Merge Blood,Слить кровь
-ElementAdjust,灵根重置,Element Reset,Сброс элемента
-ElementAdjust Description,再来搏一搏运气？,Try your luck again?,Еще раз попытать удачу?
-ElementAdjust Result,恭喜呢\n$element$,Congratulations\n$element$,Поздравляю\n$element$
-DragItemOrActorHere,拖拽装备或功法拖到这里进行收纳,Drag cultibook or item here to store,Перетащите предмет или книгу сюда для хранения
-default,默认,Default,По умолчанию
-placeholder,占位符,Placeholder,Заполнитель
-confirm,确定,Confirm,Подтвердить
-cancel,取消,Cancel,Отмена
-dissolve,解散,Dissolve,Распустить
-dissolve_group,解散分组,Dissolve Group,Распустить группу
-confirm_award,确定馈赠,Confirm,Подтвердить дар
-confirm_award_item_info,确定馈赠$item$？\n馈赠后，该生物对应装备栏将会被直接替换,Confirm the gift $item$?\nAfter the gift，the corresponding equipment slot will be replaced directly,Подтвердить дар $item$?\nПосле дара соответствующий слот снаряжения будет заменен
-confirm_award_cultibook_info,确定馈赠$cultibook$？\n馈赠后，该生物对应功法栏将会被直接替换,Confirm the gift $cultibook$?\nAfter the gift，the corresponding cultibook slot will be replaced directly,Подтвердить дар $cultibook$?\nПосле дара соответствующий слот культивационной книги будет заменен
+key,cz,en,fr,ru
+Award,旧神馈赠,The Old Gods Gift,Don des Anciens Dieux,Дар Древних Богов
+Award Description,来自旧神的馈赠\n少年，你渴望力量吗？,A gift from the Old Gods,"Un don des Anciens Dieux\nJeune homme, convoites-tu la puissance ?","Дар от Древних Богов\nМальчик， ты жаждешь силы?"
+WindowModInfo,模组信息,Mod Info,Infos du Mod,Информация о моде
+Element,灵根,Element,Racine Élémentaire,Элемент
+Element Description,灵根是生物的固有属性,Element is the inherent attribute of the creature,La Racine Élémentaire est un attribut inné de la créature,Элемент — это врожденное свойство существа
+Cultisys,修炼体系,Cultivation System,Système de Cultivation,Система культивации
+Cultisys Description,修炼体系是生物的修炼方式,Cultivation System is the way of cultivation of creatures,Le Système de Cultivation est la voie de cultivation des créatures,Система культивации — это способ совершенствования существ
+Cultibook,功法,Cultibook,Technique de Cultivation,Книга культивации
+Cultibook Description,功法辅助修炼,Cultibook assist cultivation,Les Techniques de Cultivation assistent la cultivation,Книга культивации помогает в совершенствовании
+Energy,源气,Energy,Énergie,Энергия
+Energy Description,源气是基本的修炼资源,Energy is the basic cultivation resource,L'énergie est la ressource de base de la cultivation,Энергия — это основной ресурс для совершенствования
+Blood,血脉,Blood,Lignée de Sang,Кровь
+Blood Description,血脉传承一切,Blood inheritance everything,La lignée de sang transmet tout,Кровь передает все наследие
+Item,法宝,Magic Equipment,Trésor Magique,Магическое снаряжение
+Item Description,法宝护卫修炼之路,Magic equipment guards the way of cultivation,Les trésors magiques protègent la voie de cultivation,Магическое снаряжение охраняет путь совершенствования
+Spell,法术,Spell,Sortilège,Заклинание
+Spell Description,法术护卫修炼之路,Spell guards the way of cultivation,Les sortilèges protègent la voie de cultivation,Заклинания защищают путь совершенствования
+Elixir,丹药,Elixir,Élixir,Эликсир
+Elixir Description,丹药是修炼的辅助资源,Elixir is the auxiliary resource of cultivation,L'élixir est une ressource auxiliaire de la cultivation,Эликсир — это вспомогательный ресурс для совершенствования
+Status,状态效果,Status Effect,Effet de Statut,Эффект состояния
+Other,其他,Other,Autre,Прочее
+WindowItemLibrary,异宝阁,Item Library,Trésor des Artefacts,Библиотека предметов
+WindowItemLibrary Description,天道的宝库,The treasure house of the god,Le trésor des dieux,Сокровищница Небес
+WindowCultibookLibrary,百法录,The Cultibook Library,Bibliothèque des Techniques,Библиотека культивационных книг
+WindowCultibookLibrary Description,天道的珍藏功法,The Cultibook Library of the god,Le recueil sacré des techniques de cultivation,Сокровищница культивационных книг Небес
+WindowActorLibrary,群仙阁,The Actor Library,Galerie des Immortels,Библиотека персонажей
+WindowActorLibrary Description,群仙画卷还是旧神的收纳袋？,The Actor Library of the god,Galerie des immortels ou besace des anciens dieux ?,Библиотека персонажей Небес или сумка древних богов?
+WindowBloodLibrary,血脉图谱,Blood Library,Registre des Lignées,Библиотека крови
+WindowBloodLibrary Description,血脉标本库？杂交试验场？,Blood Specimen Library? Hybridization Experiment Field?,Bibliothèque de spécimens ? Terrain d'hybridation ?,Библиотека образцов крови? Экспериментальный центр гибридизации?
+CreateBloodGroup,创建血脉分组,Create Blood Group,Créer un Groupe de Lignée,Создать группу крови
+MergeBlood,融合血脉,Merge Blood,Fusionner les Lignées,Слить кровь
+ElementAdjust,灵根重置,Element Reset,Réinitialisation Élémentaire,Сброс элемента
+ElementAdjust Description,再来搏一搏运气？,Try your luck again?,Tenter sa chance à nouveau ?,Еще раз попытать удачу?
+ElementAdjust Result,恭喜呢\n$element$,Congratulations\n$element$,Félicitations\n$element$,Поздравляю\n$element$
+DragItemOrActorHere,拖拽装备或功法拖到这里进行收纳,Drag cultibook or item here to store,Glissez un équipement ou une technique ici pour le ranger,Перетащите предмет или книгу сюда для хранения
+default,默认,Default,Défaut,По умолчанию
+placeholder,占位符,Placeholder,Espace Réservé,Заполнитель
+confirm,确定,Confirm,Confirmer,Подтвердить
+cancel,取消,Cancel,Annuler,Отмена
+dissolve,解散,Dissolve,Dissoudre,Распустить
+dissolve_group,解散分组,Dissolve Group,Dissoudre le Groupe,Распустить группу
+confirm_award,确定馈赠,Confirm,Confirmer le Don,Подтвердить дар
+confirm_award_item_info,确定馈赠$item$？\n馈赠后，该生物对应装备栏将会被直接替换,Confirm the gift $item$?\nAfter the gift，the corresponding equipment slot will be replaced directly,"Confirmer le don de $item$ ?\nAprès le don, l'emplacement d'équipement correspondant sera directement remplacé",Подтвердить дар $item$?\nПосле дара соответствующий слот снаряжения будет заменен
+confirm_award_cultibook_info,确定馈赠$cultibook$？\n馈赠后，该生物对应功法栏将会被直接替换,Confirm the gift $cultibook$?\nAfter the gift，the corresponding cultibook slot will be replaced directly,"Confirmer le don de $cultibook$ ?\nAprès le don, l'emplacement de technique correspondant sera directement remplacé",Подтвердить дар $cultibook$?\nПосле дара соответствующий слот культивационной книги будет заменен
