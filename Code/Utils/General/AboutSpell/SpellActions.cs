@@ -43,5 +43,18 @@ public static class SpellActions
     public static void default_damage_on(CW_SpellAsset spell_asset, BaseSimObject user, BaseSimObject target,
         WorldTile target_tile, float cost)
     {
+        if (target != null && target.isAlive() && user != null && user.isActor())
+        {
+            float damage = user.a.stats[S.damage];
+            
+            if (target.isActor())
+            {
+                target.a.getHit(damage, true, (AttackType)Constants.CW_AttackType.Spell, user);
+            }
+            else if (target.isBuilding())
+            {
+                target.b.getHit(damage, true, (AttackType)Constants.CW_AttackType.Spell, user);
+            }
+        }
     }
 }

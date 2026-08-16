@@ -183,7 +183,7 @@ internal static class FastVisit
 
             GameObject new_prefab = Object.Instantiate(old_prefab, CW_Core.actor_prefab_library);
             new_prefab.SetActive(false);
-            Object.Destroy(new_prefab.GetComponent<Actor>());
+            Object.DestroyImmediate(new_prefab.GetComponent<Actor>(), true);
             new_prefab.AddComponent<CW_Actor>();
             actor_prefabs[actor_prefab_paths[i]] = new_prefab;
         }
@@ -203,7 +203,7 @@ internal static class FastVisit
 
         GameObject new_prefab = Object.Instantiate(old_prefab, CW_Core.actor_prefab_library);
         new_prefab.SetActive(false);
-        Object.Destroy(new_prefab.GetComponent<Actor>());
+        Object.DestroyImmediate(new_prefab.GetComponent<Actor>(), true);
         new_prefab.AddComponent<CW_Actor>();
         actor_prefabs[pPath] = new_prefab;
         return new_prefab;
