@@ -33,7 +33,7 @@ MergeBlood,融合血脉,Merge Blood,Fusionner les Lignées,Слить кровь
 ElementAdjust,灵根重置,Element Reset,Réinitialisation Élémentaire,Сброс элемента
 ElementAdjust Description,再来搏一搏运气？,Try your luck again?,Tenter sa chance à nouveau ?,Еще раз попытать удачу?
 ElementAdjust Result,恭喜呢\n$element$,Congratulations\n$element$,Félicitations\n$element$,Поздравляю\n$element$
-DragItemOrActorHere,拖拽装备或功法拖到这里进行收纳,Drag cultibook or item here to store,Glissez un équipement ou une technique ici pour le ranger,Перетащите предмет или книгу сюда для хранения
+DragItemOrActorHere,拖拽装备或功法拖到这里进行收纳,Drag cultibook or item here to store,Glissez un équipement ou une technique ici,Перетащите предмет или книгу сюда для хранения
 default,默认,Default,Défaut,По умолчанию
 placeholder,占位符,Placeholder,Espace Réservé,Заполнитель
 confirm,确定,Confirm,Confirmer,Подтвердить
@@ -41,5 +41,6 @@ cancel,取消,Cancel,Annuler,Отмена
 dissolve,解散,Dissolve,Dissoudre,Распустить
 dissolve_group,解散分组,Dissolve Group,Dissoudre le Groupe,Распустить группу
 confirm_award,确定馈赠,Confirm,Confirmer le Don,Подтвердить дар
+confirm_award_intro,确定馈赠？,Confirm the gift?,Confirmer ce don ?,Подтвердить дар?
 confirm_award_item_info,确定馈赠$item$？\n馈赠后，该生物对应装备栏将会被直接替换,Confirm the gift $item$?\nAfter the gift，the corresponding equipment slot will be replaced directly,"Confirmer le don de $item$ ?\nAprès le don, l'emplacement d'équipement correspondant sera directement remplacé",Подтвердить дар $item$?\nПосле дара соответствующий слот снаряжения будет заменен
 confirm_award_cultibook_info,确定馈赠$cultibook$？\n馈赠后，该生物对应功法栏将会被直接替换,Confirm the gift $cultibook$?\nAfter the gift，the corresponding cultibook slot will be replaced directly,"Confirmer le don de $cultibook$ ?\nAprès le don, l'emplacement de technique correspondant sera directement remplacé",Подтвердить дар $cultibook$?\nПосле дара соответствующий слот культивационной книги будет заменен

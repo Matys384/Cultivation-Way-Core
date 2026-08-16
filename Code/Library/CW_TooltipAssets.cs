@@ -161,7 +161,8 @@ internal static class CW_TooltipAssets
         tooltip.name.text = LocalizedTextManager.getText(data.tip_name);
 
         StringBuilder str_builder = new();
-        str_builder.AppendLine($"{LocalizedTextManager.getText($"{cultisys_asset.id}_{level}")}({level + 1}境)");
+        str_builder.AppendLine(
+            $"{LocalizedTextManager.getText($"{cultisys_asset.id}_{level}")}({LM.Get("cultisys_realm_postfix").Replace("$level$", (level + 1).ToString())})");
         str_builder.AppendLine(
             $"{LM.Get(cultisys_asset.culti_energy_id)} {(int)cultisys_asset.curr_progress(actor, cultisys_asset, level)}/{(int)cultisys_asset.max_progress(actor, cultisys_asset, level)}");
 
@@ -229,8 +230,8 @@ internal static class CW_TooltipAssets
 
         tooltip.name.text = cultibook.name;
         StringBuilder str_builder = new();
-        str_builder.AppendLine($"{cultibook.author_name} 著");
-        str_builder.AppendLine($"{cultibook.editor_name} 最后修改");
+        str_builder.AppendLine(LM.Get("cultibook_author").Replace("$name$", cultibook.author_name));
+        str_builder.AppendLine(LM.Get("cultibook_last_editor").Replace("$name$", cultibook.editor_name));
 
         if (!string.IsNullOrEmpty(cultibook.description))
         {
@@ -239,7 +240,7 @@ internal static class CW_TooltipAssets
         }
 
         str_builder.AppendLine("");
-        str_builder.AppendLine(LM.Get($"cultibook_order_{cultibook.Stage}") +
+        str_builder.AppendLine(LM.Get($"cultibook_order_{cultibook.Stage}") + " " +
                                LM.Get($"item_level_{cultibook.LevelInStage}"));
 
         tooltip.addDescription(str_builder.ToString());

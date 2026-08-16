@@ -3,6 +3,7 @@ using Cultivation_Way.Core;
 using Cultivation_Way.Library;
 using Cultivation_Way.Others;
 using NeoModLoader.api.attributes;
+using NeoModLoader.General;
 #if 一米_中文名
 using Chinese_Name;
 #endif
@@ -38,7 +39,7 @@ public static class NameGenerateUtils
 #else
     public static string GenerateCultibookName(Cultibook pCultibook, CW_Actor pEditor)
     {
-        return pEditor.getName() + "的功法";
+        return LM.Get("cultibook_default_name").Replace("$name$", pEditor.getName());
     }
 
     public static string GenerateItemName(CW_ItemData pItemData, CW_ItemAsset pItemAsset, CW_Actor pCreator)
